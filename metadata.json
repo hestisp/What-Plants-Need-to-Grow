@@ -1,0 +1,6 @@
+{
+  "name": "Little Plant Heroes: What Do Plants Need to Grow?",
+  "description": "An interactive, colorful educational science game for Kindergarten students aged 5-6 to learn what plants need to grow with Pip the smiling plant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
